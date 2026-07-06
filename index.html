@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kanomwarn - สั่งขนมออนไลน์</title>
+    <title>Kanomwarn - ขนมหวานโฮมเมด</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#menu" aria-label="Kanomwarn home">
+      <a class="brand" href="./index.html" aria-label="Kanomwarn home">
         <span class="brand-mark">KW</span>
         <span>
           <strong>Kanomwarn</strong>
@@ -16,28 +16,26 @@
         </span>
       </a>
       <nav class="nav" aria-label="หลัก">
-        <a href="#menu">เมนู</a>
-        <a href="#how">วิธีสั่ง</a>
-        <a href="#checkout">ชำระเงิน</a>
+        <a href="./index.html" aria-current="page">หน้าแรก</a>
+        <a href="#special">เมนูเด่น</a>
+        <a href="#about">เรื่องของเรา</a>
+        <a href="./order.html">สั่งขนม</a>
       </nav>
-      <button class="cart-pill" type="button" data-open-cart aria-label="เปิดตะกร้า">
-        <span>ตะกร้า</span>
-        <strong data-cart-count>0</strong>
-      </button>
+      <a class="button primary compact-button" href="./order.html">สั่งเลย</a>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero home-hero" aria-labelledby="home-title">
         <div class="hero-copy">
-          <p class="eyebrow">สดใหม่ทุกเช้า ส่งทั่วกรุงเทพฯ</p>
-          <h1 id="hero-title">ขนมหวานพร้อมเสิร์ฟถึงบ้าน</h1>
+          <p class="eyebrow">อบสด ทำใหม่ทุกวัน</p>
+          <h1 id="home-title">Kanomwarn</h1>
           <p>
-            เลือกขนมไทย เบเกอรี่ และเครื่องดื่มหวานน้อย เพิ่มลงตะกร้า
-            แล้วส่งคำสั่งซื้อได้ในหน้าเดียว
+            ร้านขนมหวานโฮมเมดที่รวมทั้งขนมไทย เบเกอรี่ และเครื่องดื่มหวานน้อย
+            สำหรับวันธรรมดาที่อยากให้พิเศษขึ้นอีกนิด
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#menu">เลือกขนม</a>
-            <a class="button ghost" href="#checkout">ดูตะกร้า</a>
+            <a class="button primary" href="./order.html">ไปหน้าสั่งขนม</a>
+            <a class="button ghost" href="#special">ดูเมนูเด่น</a>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
@@ -45,85 +43,70 @@
         </div>
       </section>
 
-      <section class="filters" aria-label="ตัวกรองเมนู">
-        <button class="filter active" type="button" data-filter="all">ทั้งหมด</button>
-        <button class="filter" type="button" data-filter="thai">ขนมไทย</button>
-        <button class="filter" type="button" data-filter="bakery">เบเกอรี่</button>
-        <button class="filter" type="button" data-filter="drink">เครื่องดื่ม</button>
+      <section class="home-strip" aria-label="จุดเด่นของร้าน">
+        <article>
+          <strong>สดใหม่</strong>
+          <span>เตรียมตามรอบออร์เดอร์</span>
+        </article>
+        <article>
+          <strong>หวานกำลังดี</strong>
+          <span>รสละมุน ทานง่าย</span>
+        </article>
+        <article>
+          <strong>ส่งในเมือง</strong>
+          <span>เหมาะกับของฝากและเบรกประชุม</span>
+        </article>
       </section>
 
-      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <section class="home-section" id="special" aria-labelledby="special-title">
         <div class="section-heading">
-          <p class="eyebrow">เมนูแนะนำ</p>
-          <h2 id="menu-title">เลือกขนมที่อยากได้</h2>
+          <p class="eyebrow">เมนูเด่น</p>
+          <h2 id="special-title">ขนมที่ลูกค้าหยิบลงตะกร้าบ่อย</h2>
         </div>
-        <div class="product-grid" data-products></div>
+        <div class="featured-grid">
+          <article class="featured-card">
+            <img src="./assets/kanom-chan.svg" alt="ขนมชั้นใบเตย" />
+            <div>
+              <h3>ขนมชั้นใบเตย</h3>
+              <p>หอมใบเตย เนื้อนุ่ม สีละมุน เหมาะเป็นขนมทานเล่นและของฝาก</p>
+            </div>
+          </article>
+          <article class="featured-card">
+            <img src="./assets/mango-sticky.svg" alt="ข้าวเหนียวมะม่วง" />
+            <div>
+              <h3>ข้าวเหนียวมะม่วง</h3>
+              <p>ข้าวเหนียวมูนกะทิสดจับคู่มะม่วงสุกหวาน เป็นรสชาติที่คุ้นใจ</p>
+            </div>
+          </article>
+          <article class="featured-card">
+            <img src="./assets/thai-tea-cake.svg" alt="เค้กชาไทย" />
+            <div>
+              <h3>เค้กชาไทย</h3>
+              <p>เค้กนุ่มพร้อมครีมชาไทย หวานมันพอดีสำหรับสายเบเกอรี่</p>
+            </div>
+          </article>
+        </div>
       </section>
 
-      <section class="how" id="how" aria-labelledby="how-title">
+      <section class="story-section" id="about" aria-labelledby="about-title">
         <div>
-          <p class="eyebrow">สั่งง่าย</p>
-          <h2 id="how-title">จากครัวเราไปถึงโต๊ะคุณ</h2>
+          <p class="eyebrow">เรื่องของเรา</p>
+          <h2 id="about-title">ขนมที่ทำให้วันเล็ก ๆ อบอุ่นขึ้น</h2>
         </div>
-        <ol>
-          <li><span>1</span> เลือกสินค้าและจำนวน</li>
-          <li><span>2</span> กรอกชื่อ เบอร์โทร และที่อยู่</li>
-          <li><span>3</span> ส่งคำสั่งซื้อและรอร้านยืนยัน</li>
-        </ol>
+        <p>
+          Kanomwarn เริ่มจากครัวเล็ก ๆ ที่อยากทำขนมให้คนใกล้ตัวได้กินของอร่อย
+          สดใหม่ และไม่หวานจัด ทุกเมนูจึงถูกออกแบบให้ทานง่าย เหมาะกับทั้งซื้อกินเอง
+          ส่งให้คนสำคัญ หรือจัดเป็นชุดขนมสำหรับงานเลี้ยงเล็ก ๆ
+        </p>
       </section>
 
-      <section class="checkout" id="checkout" aria-labelledby="checkout-title">
-        <div class="order-panel">
-          <div class="section-heading">
-            <p class="eyebrow">ตะกร้าของคุณ</p>
-            <h2 id="checkout-title">สรุปคำสั่งซื้อ</h2>
-          </div>
-          <div class="cart-list" data-cart-list>
-            <p class="empty-cart">ยังไม่มีสินค้าในตะกร้า</p>
-          </div>
-          <div class="totals">
-            <div><span>ค่าสินค้า</span><strong data-subtotal>฿0</strong></div>
-            <div><span>ค่าส่ง</span><strong data-delivery>฿0</strong></div>
-            <div class="grand"><span>รวมทั้งหมด</span><strong data-total>฿0</strong></div>
-          </div>
+      <section class="home-cta" aria-labelledby="cta-title">
+        <div>
+          <p class="eyebrow">พร้อมรับออร์เดอร์</p>
+          <h2 id="cta-title">เลือกขนมแล้วส่งคำสั่งซื้อได้ในหน้าเดียว</h2>
         </div>
-
-        <form class="checkout-form" data-order-form>
-          <h2>ข้อมูลจัดส่ง</h2>
-          <label>
-            ชื่อผู้รับ
-            <input name="name" type="text" placeholder="เช่น มะลิ" required />
-          </label>
-          <label>
-            เบอร์โทร
-            <input name="phone" type="tel" placeholder="08x-xxx-xxxx" required />
-          </label>
-          <label>
-            ที่อยู่จัดส่ง
-            <textarea name="address" rows="4" placeholder="บ้านเลขที่ ถนน เขต จังหวัด" required></textarea>
-          </label>
-          <label>
-            หมายเหตุ
-            <input name="note" type="text" placeholder="หวานน้อย / โทรก่อนส่ง" />
-          </label>
-          <button class="button primary full" type="submit">ส่งคำสั่งซื้อ</button>
-          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
-        </form>
+        <a class="button primary" href="./order.html">เปิดหน้าสั่งขนม</a>
       </section>
     </main>
-
-    <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
-      <div class="drawer-backdrop" data-close-cart></div>
-      <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="ตะกร้าสินค้า">
-        <div class="drawer-head">
-          <h2>ตะกร้า</h2>
-          <button class="icon-button" type="button" data-close-cart aria-label="ปิดตะกร้า">×</button>
-        </div>
-        <div class="cart-list compact" data-cart-list-drawer></div>
-        <a class="button primary full" href="#checkout" data-close-cart>ไปชำระเงิน</a>
-      </div>
-    </aside>
-
-    <script src="./app.js"></script>
   </body>
 </html>
